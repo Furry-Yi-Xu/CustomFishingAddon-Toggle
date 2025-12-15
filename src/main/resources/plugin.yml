@@ -1,0 +1,27 @@
+name: CustomFishingAddon-Toggle
+version: ${project.version}
+main: com.yixu.CustomFishingAddonToggle
+api-version: '1.20'
+
+commands:
+  cftoggle:
+    description: "CustomFishingAddon-Toggle插件主命令"
+    usage: ""
+    aliases: [cft, cftoggle]
+
+permissions:
+  cftoggle.reload:
+    description: "允许使用 重载 命令"
+    default: op
+
+  cftoggle.on:
+    description: "允许使用 开启星露谷钓鱼 命令"
+    default: true
+
+  cftoggle.off:
+    description: "允许使用 关闭星露谷钓鱼 命令"
+    default: true
+
+depend:
+  - CustomFishing
+  - LuckPerms

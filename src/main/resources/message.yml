@@ -1,0 +1,9 @@
+Prefix: "&7[&b星露谷钓鱼状态管理&7]"
+
+Command:
+  Usage-Command: "%Prefix% &c有效命令为 /cftoggle off/on/reload"
+  Only-Player-Can-Run-This-Command: "%Prefix% &c这个命令只能由玩家执行！"
+  No-Permission-Command: "%Prefix% &c你没有权限使用命令"
+  Succeed-Reload: "%Prefix% &a所有配置文件重载成功！"
+  Succeed-Turn-On: "%Prefix% &a成功开启星露谷钓鱼效果！"
+  Succeed-Turn-Off: "%Prefix% &c成功关闭星露谷钓鱼效果！"
